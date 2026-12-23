@@ -12,6 +12,7 @@ import {
   CreditCard,
   Zap,
 } from "lucide-react";
+import { BRAND } from "../data/siteData";
 
 const SIMULATOR_STATES = [
   {
@@ -115,11 +116,24 @@ export default function HeroSection() {
           transition={{ duration: 0.6 }}
           className="lg:col-span-6 space-y-5 sm:space-y-6"
         >
-          <div className="inline-flex items-center gap-2.5 px-3.5 sm:px-4 py-1.5 rounded-full bg-white/10 border border-white/15 backdrop-blur-md text-xs sm:text-sm font-semibold">
-            <span className="w-2 h-2 rounded-full bg-[#FF8C00] animate-ping" />
-            <span className="text-[#7CC4FF]">EMI Shield</span>
-            <span className="text-slate-400">•</span>
-            <span className="text-white">Emi Shield say pay secureEcosystem</span>
+          {/* Prominent Home Page Logo Showcase */}
+          <div className="inline-flex flex-wrap items-center gap-3 sm:gap-4 p-2.5 sm:p-3 pr-4 sm:pr-5 rounded-2xl bg-white/10 border border-white/20 backdrop-blur-md shadow-[0_18px_40px_-14px_rgba(0,119,230,0.45)]">
+            <div className="bg-white rounded-xl p-1.5 sm:p-2 shadow-lg ring-2 ring-[#0077E6]/45">
+              <img
+                src={BRAND.logoPath}
+                alt="EMI Shield — Lock • Pay • Secure"
+                className="h-14 sm:h-16 w-auto object-contain rounded-lg"
+              />
+            </div>
+            <div className="space-y-0.5">
+              <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#7CC4FF]">
+                <span className="w-2 h-2 rounded-full bg-[#FF8C00] animate-ping" />
+                Safe EMI Locker
+              </div>
+              <p className="text-[11px] sm:text-xs text-slate-200 font-medium">
+                India’s Smart EMI Recovery Ecosystem
+              </p>
+            </div>
           </div>
 
           <h1 className="text-3xl sm:text-5xl xl:text-[3.4rem] font-extrabold tracking-tight leading-[1.12]">

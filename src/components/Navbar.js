@@ -61,13 +61,13 @@ export default function Navbar() {
       </div>
 
       {/* Main Nav */}
-      <nav className="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-3 group">
-          <div className="relative bg-white rounded-xl p-1 shadow-sm ring-1 ring-slate-200/80 group-hover:ring-[#0077E6]/50 transition-all duration-300 group-hover:scale-[1.03]">
+      <nav className="max-w-7xl mx-auto px-4 sm:px-6 h-18 sm:h-20 flex items-center justify-between">
+        <Link to="/" className="flex items-center gap-3 group shrink-0">
+          <div className="relative bg-white rounded-xl p-1 shadow-md ring-1 ring-slate-200/90 group-hover:ring-[#0077E6]/60 transition-all duration-300 group-hover:scale-[1.03]">
             <img
               src={BRAND.logoPath}
               alt="EMI Shield Logo"
-              className="h-9 sm:h-11 w-auto object-contain rounded-lg"
+              className="h-12 sm:h-14 w-auto object-contain rounded-lg"
             />
           </div>
         </Link>
