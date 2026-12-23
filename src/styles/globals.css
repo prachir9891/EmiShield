@@ -1,0 +1,246 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #04122e;
+  --color-navy-900: #061a40;
+  --color-navy-800: #0b2962;
+  --color-navy-700: #113a85;
+  --color-cobalt-600: #0066cc;
+  --color-cobalt-500: #0077e6;
+  --color-cobalt-400: #1e9bff;
+  --color-amber-600: #e67300;
+  --color-amber-500: #ff8c00;
+  --color-amber-400: #ffa726;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* 3D Perspective & Depth Utilities */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.perspective-1600 {
+  perspective: 1600px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Brand Gradient Surfaces matching EMI Shield Logo */
+.bg-shield-gradient {
+  background: radial-gradient(circle at 20% 20%, #0b2962 0%, #061a40 52%, #030e24 100%);
+}
+
+.bg-logo-accent {
+  background: linear-gradient(135deg, #0077e6 0%, #061a40 60%, #ff8c00 130%);
+}
+
+.text-brand-gradient {
+  background: linear-gradient(120deg, #061a40 0%, #0077e6 55%, #ff8c00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-light-gradient {
+  background: linear-gradient(120deg, #ffffff 10%, #7cc4ff 60%, #ffa726 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Premium Card Depth & Hover Polish */
+.card-premium {
+  box-shadow:
+    0 1px 2px rgba(6, 26, 64, 0.04),
+    0 12px 32px -12px rgba(6, 26, 64, 0.14);
+  transition: box-shadow 300ms ease, border-color 300ms ease, transform 300ms ease;
+}
+
+.card-premium:hover {
+  box-shadow:
+    0 4px 12px rgba(0, 119, 230, 0.08),
+    0 24px 52px -14px rgba(6, 26, 64, 0.22);
+}
+
+/* Orbital Ring Animations echoing the logo swoosh */
+@keyframes orbit-spin {
+  0% {
+    transform: rotateX(68deg) rotateY(-18deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(68deg) rotateY(-18deg) rotateZ(360deg);
+  }
+}
+
+@keyframes orbit-spin-reverse {
+  0% {
+    transform: rotateX(72deg) rotateY(22deg) rotateZ(360deg);
+  }
+  100% {
+    transform: rotateX(72deg) rotateY(22deg) rotateZ(0deg);
+  }
+}
+
+@keyframes float-3d {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(1.16);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.16);
+    opacity: 0;
+  }
+}
+
+@keyframes shimmer-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+/* Energy Wave Animations for Services Cards */
+@keyframes energy-wave-flow {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes energy-wave-flow-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes energy-beam-sweep {
+  0% {
+    transform: translateX(-130%) skewX(-18deg);
+  }
+  55%, 100% {
+    transform: translateX(230%) skewX(-18deg);
+  }
+}
+
+/* Quantum Orbit Animations for About Us Cards */
+@keyframes quantum-orbit-a {
+  0% {
+    transform: rotateX(66deg) rotateY(-28deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(66deg) rotateY(-28deg) rotateZ(360deg);
+  }
+}
+
+@keyframes quantum-orbit-b {
+  0% {
+    transform: rotateX(66deg) rotateY(32deg) rotateZ(360deg);
+  }
+  100% {
+    transform: rotateX(66deg) rotateY(32deg) rotateZ(0deg);
+  }
+}
+
+@keyframes quantum-orbit-c {
+  0% {
+    transform: rotateX(24deg) rotateY(62deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(24deg) rotateY(62deg) rotateZ(360deg);
+  }
+}
+
+.animate-orbit-blue {
+  animation: orbit-spin 14s linear infinite;
+}
+
+.animate-orbit-amber {
+  animation: orbit-spin-reverse 11s linear infinite;
+}
+
+.animate-float-3d {
+  animation: float-3d 5.5s ease-in-out infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2.4s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+.animate-shimmer {
+  animation: shimmer-slide 3.2s ease-in-out infinite;
+}
+
+.animate-energy-wave {
+  animation: energy-wave-flow 7s linear infinite;
+}
+
+.animate-energy-wave-reverse {
+  animation: energy-wave-flow-reverse 9.5s linear infinite;
+}
+
+.animate-energy-beam {
+  animation: energy-beam-sweep 4.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-quantum-a {
+  animation: quantum-orbit-a 8.5s linear infinite;
+}
+
+.animate-quantum-b {
+  animation: quantum-orbit-b 11s linear infinite;
+}
+
+.animate-quantum-c {
+  animation: quantum-orbit-c 13.5s linear infinite;
+}
+
+/* Subtle dot & tech grid */
+.bg-tech-grid {
+  background-image: radial-gradient(rgba(0, 119, 230, 0.14) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.bg-dark-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
