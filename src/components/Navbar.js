@@ -41,10 +41,10 @@ export default function Navbar() {
           <div className="flex items-center gap-3">
             <span className="inline-flex items-center gap-1.5 text-[#FFA726] font-semibold">
               <ShieldCheck className="w-3.5 h-3.5" />
-              Emi Shield say pay securePlatform
+              Safe EMI Locker Platform
             </span>
             <span className="text-slate-500">|</span>
-            <span>Powering India’s Smartphone Distributors, Retailers & NBFCs</span>
+            <span>Powering India’s Smartphone Distributors, Retailers &amp; NBFCs</span>
           </div>
           <div className="flex items-center gap-5">
             <a
@@ -61,13 +61,13 @@ export default function Navbar() {
       </div>
 
       {/* Main Nav */}
-      <nav className="max-w-7xl mx-auto px-4 sm:px-6 h-18 flex items-center justify-between">
+      <nav className="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-18 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-3 group">
           <div className="relative bg-white rounded-xl p-1 shadow-sm ring-1 ring-slate-200/80 group-hover:ring-[#0077E6]/50 transition-all duration-300 group-hover:scale-[1.03]">
             <img
               src={BRAND.logoPath}
               alt="EMI Shield Logo"
-              className="h-11 w-auto object-contain rounded-lg"
+              className="h-9 sm:h-11 w-auto object-contain rounded-lg"
             />
           </div>
         </Link>
@@ -157,6 +157,12 @@ export default function Navbar() {
                 </NavLink>
               ))}
               <div className="pt-3 flex flex-col gap-2">
+                <Link
+                  to="/services#audience"
+                  className="w-full inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold text-[#061A40] rounded-xl border border-slate-200 bg-slate-50"
+                >
+                  Partner Plans
+                </Link>
                 <Link
                   to="/contact"
                   className="w-full inline-flex items-center justify-center gap-2 px-5 py-3 text-sm font-bold text-white rounded-xl bg-gradient-to-r from-[#FF8C00] to-[#E67300]"

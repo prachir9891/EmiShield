@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @theme {
+  --breakpoint-xs: 24rem;
   --color-navy-950: #04122e;
   --color-navy-900: #061a40;
   --color-navy-800: #0b2962;

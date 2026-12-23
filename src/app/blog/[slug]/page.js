@@ -31,7 +31,7 @@ export default function BlogDetailPage() {
   return (
     <div className="bg-[#F8FAFC]">
       {/* Article Header */}
-      <section className="relative bg-shield-gradient text-white py-16 sm:py-20 overflow-hidden">
+      <section className="relative bg-shield-gradient text-white py-14 sm:py-20 overflow-hidden">
         <div aria-hidden="true" className="absolute inset-0 bg-dark-grid opacity-70" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 space-y-5">
           <Link
@@ -42,7 +42,7 @@ export default function BlogDetailPage() {
             All Knowledge Hub Articles
           </Link>
 
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="flex flex-wrap items-center gap-2.5 sm:gap-3">
             <span className="px-3 py-1 rounded-full text-xs font-bold bg-[#0077E6]/30 text-[#7CC4FF] border border-[#0077E6]/40">
               {post.category}
             </span>
@@ -52,15 +52,15 @@ export default function BlogDetailPage() {
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+          <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
             {post.title}
           </h1>
 
-          <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
+          <p className="text-sm sm:text-lg text-slate-300 leading-relaxed">
             {post.excerpt}
           </p>
 
-          <div className="pt-3 flex flex-wrap items-center gap-6 text-xs sm:text-sm text-slate-300 border-t border-white/15">
+          <div className="pt-3 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-300 border-t border-white/15">
             <span className="inline-flex items-center gap-2">
               <User className="w-4 h-4 text-[#FF8C00]" />
               <strong className="text-white">{post.author}</strong> — {post.authorRole}
@@ -78,19 +78,19 @@ export default function BlogDetailPage() {
       </section>
 
       {/* Article Body */}
-      <section className="py-14 max-w-4xl mx-auto px-4 sm:px-6">
-        <article className="rounded-3xl bg-white border border-slate-200 p-7 sm:p-11 shadow-xl space-y-8">
+      <section className="py-10 sm:py-14 max-w-4xl mx-auto px-4 sm:px-6">
+        <article className="rounded-3xl bg-white border border-slate-200 p-5 sm:p-11 shadow-xl space-y-7 sm:space-y-8">
           {post.sections.map((sec, idx) => (
             <div key={sec.heading} className="space-y-3">
-              <div className="flex items-center gap-3">
-                <span className="w-7 h-7 rounded-lg bg-[#061A40] text-[#FFA726] text-xs font-extrabold flex items-center justify-center">
+              <div className="flex items-start sm:items-center gap-3">
+                <span className="w-7 h-7 rounded-lg bg-[#061A40] text-[#FFA726] text-xs font-extrabold flex items-center justify-center shrink-0 mt-0.5 sm:mt-0">
                   0{idx + 1}
                 </span>
-                <h2 className="text-xl sm:text-2xl font-extrabold text-[#061A40]">
+                <h2 className="text-lg sm:text-2xl font-extrabold text-[#061A40]">
                   {sec.heading}
                 </h2>
               </div>
-              <p className="text-slate-600 leading-relaxed text-base pl-10">
+              <p className="text-slate-600 leading-relaxed text-sm sm:text-base sm:pl-10">
                 {sec.body}
               </p>
             </div>
@@ -99,13 +99,14 @@ export default function BlogDetailPage() {
           {/* Embedded Partner Callout */}
           <Tilt3DCard
             maxTilt={5}
-            className="mt-10 rounded-2xl bg-shield-gradient text-white p-7 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6"
+            accent="amber"
+            className="mt-8 sm:mt-10 rounded-2xl bg-shield-gradient text-white p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6"
           >
             <div>
               <p className="text-xs font-bold uppercase tracking-widest text-[#FFA726]">
                 Deploy Safe EMI Locker
               </p>
-              <h3 className="text-xl font-extrabold mt-1">
+              <h3 className="text-lg sm:text-xl font-extrabold mt-1">
                 Put This Playbook Into Action at Your Store
               </h3>
               <p className="text-sm text-slate-300 mt-1">
@@ -114,7 +115,7 @@ export default function BlogDetailPage() {
             </div>
             <Link
               to="/contact"
-              className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-bold bg-gradient-to-r from-[#FF8C00] to-[#E67300] text-white shrink-0 shadow-lg hover:brightness-110 transition"
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-bold bg-gradient-to-r from-[#FF8C00] to-[#E67300] text-white shrink-0 shadow-lg hover:brightness-110 transition"
             >
               Get Trial Keys
               <ArrowRight className="w-4 h-4" />

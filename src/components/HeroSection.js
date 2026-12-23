@@ -192,16 +192,16 @@ export default function HeroSection() {
           <div
             onMouseMove={handleStageMouseMove}
             onMouseLeave={resetTilt}
-            className="relative w-full max-w-[490px] h-[440px] sm:h-[510px] flex items-center justify-center perspective-1200 cursor-pointer select-none"
+            className="relative w-full max-w-[490px] min-h-[420px] sm:h-[510px] py-3 sm:py-0 flex items-center justify-center perspective-1200 cursor-pointer select-none"
           >
             {/* 3D Orbital Rings matching the EMI Shield logo swoosh */}
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute w-[290px] sm:w-[410px] h-[290px] sm:h-[410px] rounded-full border-[3px] border-[#0077E6]/55 shadow-[0_0_40px_rgba(0,119,230,0.35)] animate-orbit-blue"
+              className="pointer-events-none absolute w-[265px] sm:w-[410px] h-[265px] sm:h-[410px] rounded-full border-[3px] border-[#0077E6]/55 shadow-[0_0_40px_rgba(0,119,230,0.35)] animate-orbit-blue"
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute w-[255px] sm:w-[365px] h-[255px] sm:h-[365px] rounded-full border-[3px] border-[#FF8C00]/70 shadow-[0_0_35px_rgba(255,140,0,0.35)] animate-orbit-amber"
+              className="pointer-events-none absolute w-[235px] sm:w-[365px] h-[235px] sm:h-[365px] rounded-full border-[3px] border-[#FF8C00]/70 shadow-[0_0_35px_rgba(255,140,0,0.35)] animate-orbit-amber"
             />
 
             {/* 3D Tilting Smartphone Device */}
